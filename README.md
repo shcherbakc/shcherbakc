@@ -32,35 +32,14 @@
   <img src="https://img.shields.io/badge/Ozon-005BFF?style=flat-square" alt="Ozon" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/T--тест-111111?style=flat-square" alt="T-тест" />
-  <img src="https://img.shields.io/badge/Z--тест-111111?style=flat-square" alt="Z-тест" />
-  <img src="https://img.shields.io/badge/Манн——Уитни-111111?style=flat-square" alt="Манн-Уитни" />
-  <img src="https://img.shields.io/badge/A%2FB--тесты-111111?style=flat-square" alt="A/B" />
-  <img src="https://img.shields.io/badge/k--means-111111?style=flat-square" alt="k-means" />
-  <img src="https://img.shields.io/badge/Модель%20оттока-111111?style=flat-square" alt="Churn" />
-  <img src="https://img.shields.io/badge/Юнит--экономика-111111?style=flat-square" alt="Unit economics" />
-  <img src="https://img.shields.io/badge/Дерево%20метрик-111111?style=flat-square" alt="Metrics tree" />
-</p>
-
 ---
 
-<pre>
-[ БИО / 002 ]
 </pre>
-
-**Собираю данные из кабинетов, считаю метрики и отдаю дашборд или таблицу, которой реально пользуются.**
-
-Работаю на стыке аналитики и операционки: Wildberries, Ozon, Яндекс Маркет, МойСклад → единое хранилище → DataLens / таблица для планёрки. Параллельно — ML и data engineering: модель оттока, Airflow, PySpark, ClickHouse.
-
-Курс: аналитик данных, [Яндекс Практикум](https://practicum.yandex.ru/data-analyst/).
 
 > Самая сильная работа — там, где встречаются бизнес-вопрос, структура данных и понятный интерфейс решения.
 
 ---
 
-<pre>
-[ НАВЫКИ / 003 ]
 </pre>
 
 | # | Что делаю |
