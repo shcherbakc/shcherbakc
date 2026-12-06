@@ -1,6 +1,6 @@
 <!--
   Profile README · terminal / ops aesthetic (inspired by Stackbit OS)
-  GitHub markdown ≈ визуальный каркас; полный Framer-дизайн на самой платформе не воспроизводится.
+  На русском. GitHub markdown ≈ визуальный каркас; полный Framer-дизайн платформа не даёт.
 -->
 
 <pre>
