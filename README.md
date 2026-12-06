@@ -14,7 +14,33 @@
 </p>
 
 <p align="center">
-  <img src="./assets/brands.svg" alt="DataLens · Google · WB · Ozon · Маркет · МойСклад · PostgreSQL · Python" width="880" />
+
+</pre>
+
+<p>
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC00?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/DataLens-FFCC00?style=flat-square&logo=yandexcloud&logoColor=black" alt="DataLens" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white" alt="Apps Script" />
+  <img src="https://img.shields.io/badge/Wildberries-CB11AB?style=flat-square" alt="Wildberries" />
+  <img src="https://img.shields.io/badge/Ozon-005BFF?style=flat-square" alt="Ozon" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/T--тест-111111?style=flat-square" alt="T-тест" />
+  <img src="https://img.shields.io/badge/Z--тест-111111?style=flat-square" alt="Z-тест" />
+  <img src="https://img.shields.io/badge/Манн——Уитни-111111?style=flat-square" alt="Манн-Уитни" />
+  <img src="https://img.shields.io/badge/A%2FB--тесты-111111?style=flat-square" alt="A/B" />
+  <img src="https://img.shields.io/badge/k--means-111111?style=flat-square" alt="k-means" />
+  <img src="https://img.shields.io/badge/Модель%20оттока-111111?style=flat-square" alt="Churn" />
+  <img src="https://img.shields.io/badge/Юнит--экономика-111111?style=flat-square" alt="Unit economics" />
+  <img src="https://img.shields.io/badge/Дерево%20метрик-111111?style=flat-square" alt="Metrics tree" />
 </p>
 
 ---
@@ -78,35 +104,6 @@
 ---
 
 <pre>
-[ ИНСТРУМЕНТЫ / 006 ]
-</pre>
-
-<p>
-  <img src="https://img.shields.io/badge/ClickHouse-FFCC00?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/DataLens-FFCC00?style=flat-square&logo=yandexcloud&logoColor=black" alt="DataLens" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
-  <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
-  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white" alt="Apps Script" />
-  <img src="https://img.shields.io/badge/Wildberries-CB11AB?style=flat-square" alt="Wildberries" />
-  <img src="https://img.shields.io/badge/Ozon-005BFF?style=flat-square" alt="Ozon" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/T--тест-111111?style=flat-square" alt="T-тест" />
-  <img src="https://img.shields.io/badge/Z--тест-111111?style=flat-square" alt="Z-тест" />
-  <img src="https://img.shields.io/badge/Манн——Уитни-111111?style=flat-square" alt="Манн-Уитни" />
-  <img src="https://img.shields.io/badge/A%2FB--тесты-111111?style=flat-square" alt="A/B" />
-  <img src="https://img.shields.io/badge/k--means-111111?style=flat-square" alt="k-means" />
-  <img src="https://img.shields.io/badge/Модель%20оттока-111111?style=flat-square" alt="Churn" />
-  <img src="https://img.shields.io/badge/Юнит--экономика-111111?style=flat-square" alt="Unit economics" />
-  <img src="https://img.shields.io/badge/Дерево%20метрик-111111?style=flat-square" alt="Metrics tree" />
-</p>
-
 ---
 
 <pre>
