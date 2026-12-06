@@ -8,91 +8,9 @@
   <a href="https://datalens.yandex/gwm0d4w2rdb2z?_share_link=public"><img src="https://img.shields.io/badge/DataLens-FinProgress%20отток-FFCC00?style=for-the-badge&logo=yandexcloud&logoColor=black" alt="FinProgress" /></a>
 </p>
 
-**Владимир Щербаков** · Data Analyst · BI · оцифровка процессов на маркетплейсах
-
-Собираю данные из кабинетов, считаю метрики и отдаю дашборд или таблицу, которой реально пользуются.
-
 > Самая сильная работа — там, где встречаются бизнес-вопрос, структура данных и понятный интерфейс решения.
 
 ---
-
-<pre>
-[ ЧТО ДЕЛАЮ ]
-</pre>
-
-| # | Навык |
-|:--|:--|
-| `01` | Собираю данные с помощью SQL-запросов |
-| `02` | Провожу анализ данных с помощью Python |
-| `03` | Создаю дашборды в Yandex DataLens |
-| `04` | Рассчитываю бизнес-метрики |
-| `05` | Формулирую и тестирую гипотезы |
-| `06` | Анализирую A/B-тесты и даю рекомендации бизнесу |
-| `07` | Оцифровываю контур продавца WB / Ozon: API → БД → отчёт |
-
----
-
-<pre>
-[ ПРОЕКТЫ · МАРКЕТПЛЕЙСЫ ]
-</pre>
-
-Рабочий контур для селлера: вместо ручных выгрузок — расписание, единое хранилище и одна витрина.
-
-| Проект | Что внутри | Ссылка |
-|:---|:---|:---|
-| [**Пайплайн маркетплейса**](https://github.com/shcherbakc/marketplace-data-pipeline) | WB / Ozon / Маркет / МойСклад → PostgreSQL → DataLens | [репо](https://github.com/shcherbakc/marketplace-data-pipeline) |
-
-```text
-API WB / Ozon / Маркет / МойСклад
-            │
-            ▼
-   Google Apps Script (по расписанию)
-            │
-            ▼
-        PostgreSQL  ──►  DataLens / Google Таблица
-            │
-            ▼
-     маржа · выкуп · ДРР · логистика
-```
-
----
-
-<pre>
-[ ПРОЕКТЫ · ЯНДЕКС ПРАКТИКУМ · ДИПЛОМ / МАСТЕРСКАЯ ]
-</pre>
-
-| Проект | Что внутри | Ссылка |
-|:---|:---|:---|
-| [**FinProgress — мониторинг оттока**](https://github.com/shcherbakc/data-analytics-portfolio/tree/main/finprogress-churn) | ML + витрина + Airflow + ClickHouse + DataLens | [дашборд](https://datalens.yandex/gwm0d4w2rdb2z?_share_link=public) |
-| [**Taxi — витрина платежей**](https://github.com/shcherbakc/data-analytics-portfolio/tree/main/taxi-payment-mart) | PySpark · Airflow · S3 · ClickHouse | [кейс](https://github.com/shcherbakc/data-analytics-portfolio) |
-
-Кейсы без полного dump кода: [data-analytics-portfolio](https://github.com/shcherbakc/data-analytics-portfolio)
-
----
-
-<pre>
-[ ПРОЕКТЫ · ЯНДЕКС ПРАКТИКУМ · УЧЕБНЫЕ ]
-</pre>
-
-| Проект | Что внутри | Ссылка |
-|:---|:---|:---|
-| [TED-конференции](https://github.com/shcherbakc/TED_conferences) | SQL · DataLens | [дашборд](https://datalens.yandex/620d9ckzdnpwq) |
-| [Рынок недвижимости СПб и ЛО](https://github.com/shcherbakc/project_real_estate_dashboard) | SQL · DataLens | [дашборд](https://datalens.yandex/b7qf4vbd6f22v) |
-| Яндекс Книги · Афиша · онлайн-игра | SQL · Python · A/B · предобработка | учебные кейсы |
-
----
-
-<pre>
-[ ПРИНЦИПЫ ]
-</pre>
-
-| | | |
-|:--|:--|:--|
-| **01** Строить с ясностью | **02** Убирать лишнюю сложность | **03** Делать переиспользуемые контуры |
-| **04** Скорость + удобство для бизнеса | **05** Стабильные и поддерживаемые решения | **06** Сначала решение — потом дашборд |
-
----
-
 <pre>
 [ ИНСТРУМЕНТЫ ]
 </pre>
@@ -122,6 +40,63 @@ API WB / Ozon / Маркет / МойСклад
   <img src="https://img.shields.io/badge/Юнит--экономика-111111?style=flat-square" alt="Unit economics" />
   <img src="https://img.shields.io/badge/Дерево%20метрик-111111?style=flat-square" alt="Metrics tree" />
 </p>
+
+---
+<pre>
+[ ЧТО ДЕЛАЮ ]
+</pre>
+
+| # | Навык |
+|:--|:--|
+| `01` | Собираю данные с помощью SQL-запросов |
+| `02` | Провожу анализ данных с помощью Python |
+| `03` | Создаю дашборды в Yandex DataLens |
+| `04` | Рассчитываю бизнес-метрики |
+| `05` | Формулирую и тестирую гипотезы |
+| `06` | Анализирую A/B-тесты и даю рекомендации бизнесу |
+| `07` | Оцифровываю контур продавца WB / Ozon: API → БД → отчёт |
+
+---
+
+<pre>
+
+| Проект | Что внутри | Ссылка |
+|:---|:---|:---|
+| [**Пайплайн маркетплейса**](https://github.com/shcherbakc/marketplace-data-pipeline) | WB / Ozon / Маркет / МойСклад → PostgreSQL → DataLens | [репо](https://github.com/shcherbakc/marketplace-data-pipeline) |
+
+---
+
+<pre>
+</pre>
+
+| Проект | Что внутри | Ссылка |
+|:---|:---|:---|
+| [**FinProgress — мониторинг оттока**](https://github.com/shcherbakc/data-analytics-portfolio/tree/main/finprogress-churn) | ML + витрина + Airflow + ClickHouse + DataLens | [дашборд](https://datalens.yandex/gwm0d4w2rdb2z?_share_link=public) |
+| [**Taxi — витрина платежей**](https://github.com/shcherbakc/data-analytics-portfolio/tree/main/taxi-payment-mart) | PySpark · Airflow · S3 · ClickHouse | [кейс](https://github.com/shcherbakc/data-analytics-portfolio) |
+
+Кейсы без полного dump кода: [data-analytics-portfolio](https://github.com/shcherbakc/data-analytics-portfolio)
+
+---
+
+<pre>
+</pre>
+
+| Проект | Что внутри | Ссылка |
+|:---|:---|:---|
+| [TED-конференции](https://github.com/shcherbakc/TED_conferences) | SQL · DataLens | [дашборд](https://datalens.yandex/620d9ckzdnpwq) |
+| [Рынок недвижимости СПб и ЛО](https://github.com/shcherbakc/project_real_estate_dashboard) | SQL · DataLens | [дашборд](https://datalens.yandex/b7qf4vbd6f22v) |
+| Яндекс Книги · Афиша · онлайн-игра | SQL · Python · A/B · предобработка | учебные кейсы |
+
+---
+
+<pre>
+[ ПРИНЦИПЫ ]
+</pre>
+
+| | | |
+|:--|:--|:--|
+| **01** Строить с ясностью | **02** Убирать лишнюю сложность | **03** Делать переиспользуемые контуры |
+| **04** Скорость + удобство для бизнеса | **05** Стабильные и поддерживаемые решения | **06** Сначала решение — потом дашборд |
 
 ---
 
