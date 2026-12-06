@@ -65,6 +65,8 @@
 
 <pre>
 
+</pre>
+
 | Проект | Что внутри | Ссылка |
 |:---|:---|:---|
 | [**FinProgress — мониторинг оттока**](https://github.com/shcherbakc/data-analytics-portfolio/tree/main/finprogress-churn) | ML + витрина + Airflow + ClickHouse | [дашборд](https://datalens.yandex/gwm0d4w2rdb2z?_share_link=public) |
@@ -74,8 +76,10 @@
 | [Рынок недвижимости СПб и ЛО](https://github.com/shcherbakc/project_real_estate_dashboard) | SQL · DataLens | [дашборд](https://datalens.yandex/b7qf4vbd6f22v) |
 | Яндекс Книги · Афиша · онлайн-игра | SQL · Python · A/B · предобработка | учебные кейсы |
 
-**Маркетплейсы (WB / Ozon):** вместо ежедневных ручных выгрузок — скрипт по расписанию, единое хранилище и одна витрина для маржи, выкупа, логистики и рекламы. Подробнее в [marketplace-data-pipeline](https://github.com/shcherbakc/marketplace-data-pipeline).
 
+<pre>
+
+</pre>
 ---
 
 <pre>
